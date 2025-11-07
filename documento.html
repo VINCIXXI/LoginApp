@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingreso Documento - Leonisa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Barra superior con botón de regreso -->
+        <div class="top-bar">
+            <button class="back-button" onclick="window.location.href='index.html'">
+                <div class="back-icon"></div>
+            </button>
+        </div>
+
+        <!-- Contenido principal -->
+        <div class="document-form">
+            <h1>Ingresa tu documento de identidad</h1>
+            
+            <div class="text-field">
+                <input type="number" id="documentInput" placeholder="Escribe aquí" pattern="[0-9]*">
+            </div>
+
+            <button class="btn-next" id="btnNext" disabled onclick="window.location.href='password.html'">Siguiente</button>
+        </div>
+
+        <!-- Sección de registro -->
+        <div class="register-section">
+            <span>Aún no soy Ejecutiva</span>
+            <img src="http://localhost:3845/assets/1b1d31e886f5111735dc6c80e480beb04327344f.svg" alt="arrow" class="arrow-icon">
+            <a href="#" class="register-link">Registrarme</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

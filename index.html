@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Leonisa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+    
+
+        <!-- Encabezado -->
+        <div class="header">
+            <div class="header-content">
+                <div class="business-info">
+                    <span class="light">NEGOCIO</span>
+                    <span class="bold">LEONISA</span>
+                </div>
+                <div class="divider-svg">
+                    <img src="http://localhost:3845/assets/03c70b770c71b27d2f9c17e356a14a9d51fca7bd.svg" alt="divider" style="width:93px;height:16px;" />
+                </div>
+                <div class="welcome-message">
+                    <div class="welcome-badge">Bienvenida a la</div>
+                    <span class="venta-por">VENTA POR</span>
+                    <span class="catalogo">CATÁLOGO</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Imagen principal -->
+        <div class="main-image"></div>
+
+        <!-- Selector de país -->
+        <div class="country-selector">
+            <select id="selectPais" class="select-pais">
+                <option value="" selected disabled>Selecciona tu país</option>
+                <option value="colombia">Colombia</option>
+                <option value="peru">Perú</option>
+                <option value="ecuador">Ecuador</option>
+                <option value="chile">Chile</option>
+                <option value="guatemala">Guatemala</option>
+                <option value="costarica">Costa Rica</option>
+            </select>
+            <span class="flag-pais" id="flagPais" style="display:none;"></span>
+        </div>
+
+        <!-- Título de selección -->
+        <h2 class="selection-title">Selecciona una opción</h2>
+
+        <!-- Opciones de login -->
+        <div class="login-options">
+            <div class="option-card" onclick="window.location.href='documento.html'">
+                <div class="icon-button">
+                    <img src="http://localhost:3845/assets/b4306b2d597a2ca113a7d5c52bbbfe31363e3130.svg" alt="icono cuenta" class="account-circle-icon" width="40" height="40" />
+                </div>
+                <p>Ya vendo Leonisa</p>
+                <button class="btn-primary" id="btnLogin" disabled>Iniciar sesión</button>
+            </div>
+            
+            <div class="option-card">
+                <div class="icon-button">
+                    <img src="http://localhost:3845/assets/5b7533c407d526be6b81566c36fbbdfa9c8c6fee.svg" alt="icono agregar persona" class="person-add-icon" width="40" height="40" style="display:block;" />
+                </div>
+                <p>Quiero vender</p>
+                <button class="btn-outline" id="btnRegister" disabled>Registrarme</button>
+            </div>
+        </div>
+    </div>
+    <script src="pais.js"></script>
+</body>
+</html>
